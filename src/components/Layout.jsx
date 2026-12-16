@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
 import { COMPANY_INFO, NAV_ITEMS } from '../data/siteData';
+import { assetUrl } from '../utils/assetUrl';
 
 function HamburgerIcon() {
   return (
@@ -195,7 +196,7 @@ export default function Layout() {
             onClick={closeSidebar}
           >
             <img
-              src="/assets/logo-header.png"
+              src={assetUrl('assets/logo-header.png')}
               alt=""
               width="569"
               height="254"

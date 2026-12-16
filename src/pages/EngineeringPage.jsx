@@ -6,6 +6,7 @@ import {
   MATERIAL_SYSTEMS,
 } from '../data/engineeringData';
 import useDocumentTitle from '../hooks/useDocumentTitle';
+import { assetUrl } from '../utils/assetUrl';
 
 const BENTO_VARIANTS = {
   concept: 'bento-tile--wide bento-tile--light',
@@ -39,7 +40,7 @@ export default function EngineeringPage() {
       <section className="wrap section">
         <div className="feature engineering-feature">
           <img
-            src="/assets/hero.webp"
+            src={assetUrl('assets/hero.webp')}
             alt="Architectural visualisation of a contemporary building with a cantilevered glazed frontage"
             width="1536"
             height="1024"

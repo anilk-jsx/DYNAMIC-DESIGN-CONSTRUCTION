@@ -3,6 +3,7 @@ import Lightbox from '../components/Lightbox';
 import PageMast from '../components/PageMast';
 import { LANDSCAPE_GALLERY, LANDSCAPE_SERVICES } from '../data/portfolioData';
 import useDocumentTitle from '../hooks/useDocumentTitle';
+import { assetUrl } from '../utils/assetUrl';
 
 export default function LandscapePage() {
   useDocumentTitle('Creative Landscape & Outdoor Architectural Design');
@@ -19,7 +20,7 @@ export default function LandscapePage() {
       <section className="wrap section">
         <div className="feature">
           <img
-            src="/assets/garden-aerial.webp"
+            src={assetUrl('assets/garden-aerial.webp')}
             alt="Tropical garden concept with a pavilion, ponds and paths"
           />
           <div>
@@ -91,7 +92,7 @@ export default function LandscapePage() {
               aria-label="View Woodland timber installation"
               onClick={() =>
                 setPreview({
-                  src: '/assets/woodland-timber-installation.jpg',
+                  src: assetUrl('assets/woodland-timber-installation.jpg'),
                   alt: 'A circular timber sculpture framed by trees and stepped log seating',
                   title: 'Woodland timber installation',
                   subtitle: 'External design reference · Xiaohongshu ID 7411561700',
@@ -100,7 +101,7 @@ export default function LandscapePage() {
             >
               <img
                 className="submitted-image"
-                src="/assets/woodland-timber-installation.jpg"
+                src={assetUrl('assets/woodland-timber-installation.jpg')}
                 alt="A circular timber sculpture framed by trees and stepped log seating"
                 loading="lazy"
               />

@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { EXPERTISE_ITEMS } from '../data/siteData';
 import useDocumentTitle from '../hooks/useDocumentTitle';
+import { assetUrl } from '../utils/assetUrl';
 
 export default function HomePage() {
   useDocumentTitle('Dynamic Design and Construction | Artistic Architecture & Engineering');
@@ -9,7 +10,7 @@ export default function HomePage() {
     <>
       <section className="home-hero">
         <img
-          src="/assets/eagle-front.webp"
+          src={assetUrl('assets/eagle-front.webp')}
           alt="Eagle House concept with a sweeping wing-shaped roof"
           fetchPriority="high"
         />
@@ -77,7 +78,7 @@ export default function HomePage() {
       <section className="wrap section">
         <div className="feature">
           <img
-            src="/assets/eagle-close.webp"
+            src={assetUrl('assets/eagle-close.webp')}
             alt="Close view of the eagle sculpture and wing-shaped roof"
             loading="lazy"
           />

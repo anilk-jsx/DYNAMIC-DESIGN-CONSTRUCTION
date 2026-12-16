@@ -1,3 +1,5 @@
+import { assetUrl } from '../utils/assetUrl';
+
 export const NAV_ITEMS = [
   { label: 'Home', to: '/' },
   { label: 'About', to: '/about' },
@@ -36,7 +38,7 @@ export const EXPERTISE_ITEMS = [
     title: 'Architectural Design',
     description:
       'Innovative architectural concepts combining creativity, functionality, and engineering considerations.',
-    image: '/assets/eagle-aerial.webp',
+    image: assetUrl('assets/eagle-aerial.webp'),
     alt: 'Aerial view of the Eagle House concept',
     to: '/engineering',
   },
@@ -44,7 +46,7 @@ export const EXPERTISE_ITEMS = [
     title: 'Engineering Consultancy',
     description:
       'Technical engineering support to develop practical, safe, and constructible design solutions.',
-    image: '/assets/eagle-views.webp',
+    image: assetUrl('assets/eagle-views.webp'),
     alt: 'Eagle House design studies',
     to: '/engineering#consultancy',
   },
@@ -52,7 +54,7 @@ export const EXPERTISE_ITEMS = [
     title: 'Artistic & Themed Construction',
     description:
       'Specialized design and construction of imaginative structures, themed environments, and sculptural architectural elements.',
-    image: '/assets/avatar-house-waterfall.webp',
+    image: assetUrl('assets/avatar-house-waterfall.webp'),
     alt: 'Avatar-Themed House above a waterfall lagoon',
     to: '/themed-builds',
   },
@@ -60,7 +62,7 @@ export const EXPERTISE_ITEMS = [
     title: 'Landscape & Outdoor Environments',
     description:
       'Creative integration of architecture, landscape features, artistic elements, and outdoor spaces.',
-    image: '/assets/garden-aerial-preview.webp',
+    image: assetUrl('assets/garden-aerial-preview.webp'),
     alt: 'Aerial view of a tropical garden concept',
     to: '/landscape',
   },
@@ -68,7 +70,7 @@ export const EXPERTISE_ITEMS = [
     title: 'Construction & Project Delivery',
     description:
       'Coordinated construction execution, project planning, and technical management from design development through completion.',
-    image: '/assets/waterfall-site.webp',
+    image: assetUrl('assets/waterfall-site.webp'),
     alt: 'Waterfall and rockwork during construction',
     to: '/delivery',
   },
